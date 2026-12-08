@@ -23,15 +23,24 @@ The following message appeared in the `ContinuityCaptureAgent` system logs:
 skipping because Continuity Camera is disabled on the host side
 ```
 
-**Tested on my setup:**
+**Tested ~~only~~ on my setup:**
 
 - MacBook Pro 14-inch (M1 Pro)
 - macOS 27.2.1 (build 26B131)
-- iPhone 15 Pro
+- iPhone 15 Pro (iOS 27.2.1)
+
+
+Update: It has already helped [another Reddit user](https://www.reddit.com/r/macbook/s/wBMXceSP77)!
+
+**His setup:**
+
+- MacBook PROLED (Mac17,11)
+- macOS 27.2.1 (26B8132)
+- iPhone XR (iOS 18)
 
 ## 2. The fix / Usage
 
-> **Disclaimer:** I'm not particularly experienced with macOS internals, reverse engineering or Objective-C. Both utilities were written by ChatGPT during our investigation, and I cannot personally vouch for their safety or compatibility with other systems. They rely on undocumented Apple APIs. Review the source code before running it and use it at your own risk. This fix has only been verified on my own setup.
+> **Disclaimer:** I'm not particularly experienced with macOS internals, reverse engineering or Objective-C. Both utilities were written by ChatGPT during our investigation, and I cannot personally vouch for their safety or compatibility with other systems. They rely on undocumented Apple APIs. Review the source code before running it and use it at your own risk. This fix has been verified on my setup and independently confirmed by [another Reddit user](https://www.reddit.com/r/macbook/s/wBMXceSP77).
 
 You will need Apple's Xcode Command Line Tools. If they are not already installed, run:
 
