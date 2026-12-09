@@ -30,17 +30,11 @@ skipping because Continuity Camera is disabled on the host side
 - iPhone 15 Pro (iOS 27.2.1)
 
 
-Update: It has already helped [another Reddit user](https://www.reddit.com/r/macbook/s/wBMXceSP77)!
-
-**His setup:**
-
-- MacBook PROLED (Mac17,11)
-- macOS 27.2.1 (26B8132)
-- iPhone XR (iOS 18)
+Update: It has already helped [another Reddit users](https://www.reddit.com/r/macbook/comments/1y4hyna/continuity_camera_disabled_on_the_host_side_on/)!
 
 ## 2. The fix / Usage
 
-> **Disclaimer:** I'm not particularly experienced with macOS internals, reverse engineering or Objective-C. Both utilities were written by ChatGPT during our investigation, and I cannot personally vouch for their safety or compatibility with other systems. They rely on undocumented Apple APIs. Review the source code before running it and use it at your own risk. This fix has been verified on my setup and independently confirmed by [another Reddit user](https://www.reddit.com/r/macbook/s/wBMXceSP77).
+> **Disclaimer:** I'm not particularly experienced with macOS internals, reverse engineering or Objective-C. Both utilities were written by ChatGPT during our investigation, and I cannot personally vouch for their safety or compatibility with other systems. They rely on undocumented Apple APIs. Review the source code before running it and use it at your own risk. This fix has been verified on my setup and independently confirmed by [another Reddit users](https://www.reddit.com/r/macbook/comments/1y4hyna/continuity_camera_disabled_on_the_host_side_on/).
 
 You will need Apple's Xcode Command Line Tools. If they are not already installed, run:
 
